@@ -1,0 +1,8 @@
+<h2>🎧 Video Sesi Kapat</h2>
+
+<input type="file" accept="video/*" (change)="onFile($event)" />
+<br /><br />
+
+<button (click)="upload()" [disabled]="!file || loading">
+  {{ loading ? 'İşleniyor...' : 'Sesi Kapat' }}
+</button>
